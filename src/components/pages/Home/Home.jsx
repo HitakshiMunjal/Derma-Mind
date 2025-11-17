@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useApp } from '../../../contexts/AppContext';
 import './Home.css';
 
@@ -7,6 +7,7 @@ const Home = () => {
   const { wishlist, addToWishlist, removeFromWishlist, isInWishlist } = useApp();
   const [featuredProducts, setFeaturedProducts] = useState([]);
   const [loading, setLoading] = useState(true);
+  const navigate = useNavigate();
 
   useEffect(() => {
     // Fetch featured products from API
@@ -37,7 +38,7 @@ const Home = () => {
   };
 
   const viewProductDetails = (productId) => {
-    window.location.href = `/product/${productId}`;
+    navigate(`/product/${productId}`);
   };
 
   return (
@@ -66,7 +67,7 @@ const Home = () => {
           </div>
           <div className="hero-image-container">
             <img 
-              src="/assets/images/hero-image.jpg" 
+              src="/assets/images/hh.jpg" 
               alt="A person using a phone for a skin analysis" 
               className="hero-image"
               onError={(e) => {
@@ -169,7 +170,7 @@ const Home = () => {
         <p className="section-description">Our AI-powered analysis reveals insights about your skin in seconds</p>
         <div className="cta-content-container">
           <img 
-            src="/assets/images/analysis-demo.jpg" 
+            src="/assets/images/aa.jpg" 
             alt="Woman getting her skin analyzed" 
             className="cta-image"
             onError={(e) => {
@@ -198,6 +199,85 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Loved by Users Section */}
+      <section className="loved-by-users">
+        <h1 className="jack">Loved by Users</h1>
+        <p className="lion">Join thousands who've transformed their skincare routine with DermaMind</p>
+        <div className="head">
+          <div className="head1">
+            <img 
+              src="/assets/images/user1.jpg" 
+              alt="Priya M." 
+              className="img"
+              onError={(e) => {
+                e.target.src = 'https://via.placeholder.com/70x70/008080/ffffff?text=PM';
+              }}
+            />
+            <p className="para">Priya M., 24</p>
+            <div className="star">
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+            </div> 
+            <div className="quotes"><span className="material-symbols-outlined">format_quote</span></div> 
+            <p className="para1">"Finally found a moisturizer that doesn't break me out! The AI recommendations are scarily accurate."</p>
+          </div>
+          <div className="head1">
+            <img 
+              src="/assets/images/user2.jpg" 
+              alt="Sarah K." 
+              className="img"
+              onError={(e) => {
+                e.target.src = 'https://via.placeholder.com/70x70/008080/ffffff?text=SK';
+              }}
+            />
+            <p className="para">Sarah K., 31</p>
+            <div className="star">
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="far fa-star"></i>
+            </div> 
+            <div className="quotes"><span className="material-symbols-outlined">format_quote</span></div> 
+            <p className="para1">DermaMind helped me understand my skin like never before. My routine is now perfectly tailored to my needs.</p>
+          </div>
+          <div className="head1">
+            <img 
+              src="/assets/images/user3.jpg" 
+              alt="Maria L." 
+              className="img"
+              onError={(e) => {
+                e.target.src = 'https://via.placeholder.com/70x70/008080/ffffff?text=ML';
+              }}
+            />
+            <p className="para">Maria L., 28</p>
+            <div className="star">
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+              <i className="fas fa-star"></i>
+            </div> 
+            <div className="quotes"><span className="material-symbols-outlined">format_quote</span></div> 
+            <p className="para1">"The ingredient transparency feature is a game-changer. I finally know what I'm putting on my skin!"</p>
+          </div>
+        </div>
+      </section>
+      
+      {/* Final CTA Section */}
+      <div className="start">
+        <button id="button">Ready to Transform Your Skin?</button>
+        <h1 className="h">Start Your Personalized</h1>
+        <h1 className="h highlight">Skincare Journey Today</h1>
+        <p className="sat">Join thousands who've discovered their perfect skincare routine with AI-powered analysis. Your skin transformation starts here.</p>
+        <button id="btn1" onClick={() => navigate('/analysis')}>
+          Get Started - It's free &rarr;
+        </button>
+      </div>
     </div>
   );
 };

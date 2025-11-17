@@ -84,3 +84,157 @@ button {
     opacity: 0;
   }
 }
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Material Icons - Modern Implementation */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  
+  /* Modern font rendering - removed vendor prefixes */
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Font Awesome icons */
+.fas, .far, .fab {
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+}
+
+.fab {
+  font-family: 'Font Awesome 6 Brands';
+}
+
+/* Ensure icons are visible and properly styled */
+.material-symbols-outlined,
+.fas, .far, .fab {
+  color: inherit;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+
+/* ========== SPECIFIC ICON STYLES ========== */
+
+/* Wishlist icons */
+.wishlist-icon.material-symbols-outlined {
+  font-size: 20px;
+  color: gray;
+}
+
+.wishlist-icon.material-symbols-outlined.active {
+  color: #e55a99;
+  font-variation-settings: 'FILL' 1;
+}
+
+/* Star ratings */
+.product-rating .fas.fa-star {
+  color: #FFD700;
+}
+
+/* Search icons */
+.search-icon.material-symbols-outlined {
+  color: var(--text-muted);
+}
+
+/* Input field icons */
+.input-icon.material-symbols-outlined {
+  color: var(--text-muted);
+}
+
+/* Social media buttons */
+.social-btn .fab {
+  font-size: 1.1em;
+}
+
+/* Navigation and action icons */
+.back-button .material-symbols-outlined {
+  color: var(--primary-color);
+}
+
+.section-title .material-symbols-outlined {
+  color: var(--primary-color);
+}
+
+.benefit-icon.material-symbols-outlined {
+  color: var(--primary-color);
+}
+
+/* Large display icons */
+.upload-icon .material-symbols-outlined {
+  color: var(--text-muted);
+  font-size: 3em;
+}
+
+.error-state .material-symbols-outlined {
+  color: var(--text-muted);
+  font-size: 4em;
+}
+
+.empty-wishlist .material-symbols-outlined {
+  color: var(--text-muted);
+  font-size: 4em;
+}
+
+.no-products .material-symbols-outlined {
+  color: var(--text-muted);
+  font-size: 4em;
+}
+
+/* Quote icons */
+.quotes .material-symbols-outlined {
+  color: #00BFFF;
+  font-size: 2em;
+}
+
+/* Step card icons */
+.step-card .material-symbols-outlined {
+  color: var(--text-light);
+  font-size: 1.5em;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 768px) {
+  .material-symbols-outlined {
+    font-size: 20px;
+  }
+  
+  .upload-icon .material-symbols-outlined,
+  .error-state .material-symbols-outlined,
+  .empty-wishlist .material-symbols-outlined,
+  .no-products .material-symbols-outlined {
+    font-size: 3em;
+  }
+}
+
+@media (max-width: 480px) {
+  .material-symbols-outlined {
+    font-size: 18px;
+  }
+  
+  .wishlist-icon.material-symbols-outlined {
+    font-size: 18px;
+  }
+}

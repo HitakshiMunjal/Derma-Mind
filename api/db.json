@@ -13,7 +13,7 @@
       "rating": 4.5,
       "reviews": 234,
       "size": "150ml",
-      "image": "/assets/images/products/cleanser-1.jpg"
+      "image": "/assets/images/cleanser-1.jpg"
     },
     {
       "id": "2", 
@@ -28,7 +28,7 @@
       "rating": 4.7,
       "reviews": 189,
       "size": "30ml",
-      "image": "/assets/images/products/serum-1.jpg"
+      "image": "/assets/images/serum-1.jpg"
     },
     {
       "id": "3",
@@ -43,7 +43,7 @@
       "rating": 4.6,
       "reviews": 312,
       "size": "50ml",
-      "image": "/assets/images/products/moisturizer-1.jpg"
+      "image": "/assets/images/moisturizer-1.jpg"
     },
     {
       "id": "4",
@@ -58,7 +58,7 @@
       "rating": 4.4,
       "reviews": 167,
       "size": "120ml",
-      "image": "/assets/images/products/toner-1.jpg"
+      "image": "/assets/images/toner-1.jpg"
     },
     {
       "id": "5",
@@ -73,7 +73,7 @@
       "rating": 4.8,
       "reviews": 278,
       "size": "50ml",
-      "image": "/assets/images/products/sunscreen-1.jpg"
+      "image": "/assets/images/sunscreen-1.jpg"
     },
     {
       "id": "6",
@@ -88,7 +88,7 @@
       "rating": 4.5,
       "reviews": 145,
       "size": "30ml",
-      "image": "/assets/images/products/oil-1.jpg"
+      "image": "/assets/images/oil-1.jpg"
     }
   ],
   "users": [
