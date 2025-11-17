@@ -1,0 +1,110 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Hydrating Facial Cleanser",
+      "description": "Gentle cleanser for all skin types",
+      "fullDescription": "A gentle, pH-balanced cleanser that effectively removes impurities while maintaining skin's natural moisture barrier. Perfect for daily use.",
+      "price": "₹1,200",
+      "category": "cleanser",
+      "skinTypes": ["dry", "normal", "sensitive", "combination"],
+      "concerns": ["dryness", "sensitivity", "redness"],
+      "ingredients": ["Glycerin", "Ceramides", "Hyaluronic Acid", "Green Tea Extract"],
+      "rating": 4.5,
+      "reviews": 234,
+      "size": "150ml",
+      "image": "/assets/images/products/cleanser-1.jpg"
+    },
+    {
+      "id": "2", 
+      "name": "Vitamin C Brightening Serum",
+      "description": "Antioxidant serum for radiant skin",
+      "fullDescription": "Potent Vitamin C serum that brightens complexion, reduces dark spots, and provides antioxidant protection against environmental damage.",
+      "price": "₹2,950",
+      "category": "serum", 
+      "skinTypes": ["all"],
+      "concerns": ["dullness", "pigmentation", "aging", "dark spots"],
+      "ingredients": ["L-Ascorbic Acid", "Vitamin E", "Ferulic Acid", "Hyaluronic Acid"],
+      "rating": 4.7,
+      "reviews": 189,
+      "size": "30ml",
+      "image": "/assets/images/products/serum-1.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Barrier Repair Moisturizer", 
+      "description": "Intensive hydration for sensitive skin",
+      "fullDescription": "Rich, non-comedogenic moisturizer that repairs skin barrier, reduces redness, and provides 72-hour hydration.",
+      "price": "₹1,800",
+      "category": "moisturizer",
+      "skinTypes": ["sensitive", "dry", "normal"],
+      "concerns": ["redness", "barrier damage", "dryness", "sensitivity"],
+      "ingredients": ["Ceramides", "Cholesterol", "Niacinamide", "Panthenol"],
+      "rating": 4.6,
+      "reviews": 312,
+      "size": "50ml",
+      "image": "/assets/images/products/moisturizer-1.jpg"
+    },
+    {
+      "id": "4",
+      "name": "AHA/BHA Exfoliating Toner",
+      "description": "Gentle chemical exfoliation",
+      "fullDescription": "Dual-acid toner with AHA and BHA that gently exfoliates, unclogs pores, and improves skin texture without irritation.",
+      "price": "₹1,650",
+      "category": "toner",
+      "skinTypes": ["oily", "combination", "normal"],
+      "concerns": ["acne", "blackheads", "uneven texture", "congestion"],
+      "ingredients": ["Glycolic Acid", "Salicylic Acid", "Aloe Vera", "Allantoin"],
+      "rating": 4.4,
+      "reviews": 167,
+      "size": "120ml",
+      "image": "/assets/images/products/toner-1.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Mineral Sunscreen SPF 50",
+      "description": "Broad-spectrum physical protection",
+      "fullDescription": "Lightweight mineral sunscreen that provides strong UV protection without white cast. Suitable for sensitive skin.",
+      "price": "₹2,200",
+      "category": "sunscreen", 
+      "skinTypes": ["all"],
+      "concerns": ["sun protection", "sensitivity", "redness"],
+      "ingredients": ["Zinc Oxide", "Titanium Dioxide", "Niacinamide", "Squalane"],
+      "rating": 4.8,
+      "reviews": 278,
+      "size": "50ml",
+      "image": "/assets/images/products/sunscreen-1.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Overnight Repair Face Oil",
+      "description": "Nourishing blend for overnight recovery",
+      "fullDescription": "Luxurious facial oil blend that nourishes, repairs, and revitalizes skin while you sleep. Perfect for dry and mature skin.",
+      "price": "₹3,200",
+      "category": "face-oil",
+      "skinTypes": ["dry", "mature", "normal"],
+      "concerns": ["dryness", "aging", "fine lines", "dullness"],
+      "ingredients": ["Jojoba Oil", "Rosehip Oil", "Sea Buckthorn Oil", "Vitamin E"],
+      "rating": 4.5,
+      "reviews": 145,
+      "size": "30ml",
+      "image": "/assets/images/products/oil-1.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "demo@dermamind.com",
+      "name": "Demo User",
+      "joined": "2024-01-15",
+      "skinType": "combination",
+      "mainConcern": "acne"
+    }
+  ],
+  "appInfo": {
+    "name": "DermaMind",
+    "version": "1.0",
+    "description": "AI-Powered Skincare Analysis Platform",
+    "collegeProject": true
+  }
+}

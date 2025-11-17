@@ -1,0 +1,111 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 1s ease-in;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.logo a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  font-weight: 500;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+  transform: translateY(var(--hover-translate));
+}
+
+.nav-link.active {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+#login {
+  border: 2px solid #0a8585;
+  border-radius: 9px;
+  color: gray;
+  background-color: white;
+  padding: 8px 16px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+#login:hover {
+  background-color: #018989;
+  border-color: #016d6d;
+  color: white;
+}
+
+.wishlist-count {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7em;
+  margin-left: 5px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+  }
+  
+  .navbar {
+    gap: 15px;
+  }
+  
+  .nav-link {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 15px 5%;
+  }
+  
+  .logo {
+    font-size: 1.5em;
+  }
+  
+  .navbar {
+    gap: 10px;
+  }
+  
+  .nav-link {
+    font-size: 0.8em;
+  }
+  
+  #login {
+    padding: 6px 12px;
+    font-size: 0.8em;
+  }
+}

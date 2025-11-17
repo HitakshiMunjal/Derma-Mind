@@ -1,0 +1,129 @@
+.skin-analysis-container {
+  min-height: 80vh;
+}
+
+.analysis-hero {
+  text-align: center;
+  padding: 80px 20px 40px;
+  background-color: #f5f6f8;
+}
+
+.analysis-title {
+  font-size: 2.5em;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+}
+
+.analysis-subtitle {
+  color: var(--text-muted);
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.upload-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  text-align: center;
+}
+
+.upload-area {
+  border: 2px dashed #ddd;
+  border-radius: 15px;
+  padding: 60px 20px;
+  margin: 30px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  border-color: var(--primary-color);
+  background-color: #f9f9f9;
+}
+
+.upload-icon {
+  font-size: 3em;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.upload-text {
+  color: var(--text-muted);
+  margin-bottom: 15px;
+}
+
+.upload-hint {
+  font-size: 0.9em;
+  color: #aaa;
+}
+
+.analyze-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+.analyze-btn:hover {
+  background-color: #006666;
+  transform: translateY(-2px);
+}
+
+.analyze-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.coming-soon {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #f0f9f9;
+  border-radius: 20px;
+  text-align: center;
+  border-left: 4px solid var(--primary-color);
+}
+
+.coming-soon h2 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.coming-soon p {
+  color: var(--text-dark);
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.coming-soon ul {
+  text-align: left;
+  max-width: 500px;
+  margin: 20px auto;
+  color: var(--text-dark);
+}
+
+.coming-soon li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .upload-section {
+    margin: 20px;
+    padding: 20px;
+  }
+  
+  .coming-soon {
+    margin: 20px;
+    padding: 20px;
+  }
+}
